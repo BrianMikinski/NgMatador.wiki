@@ -10,4 +10,7 @@ ng generate @angular/material:material-nav --name=mainNav2 --module=app.module.t
 ```
 ### Good example for configuring a fixed nav bar and side nav bar
 - See the following examples for using **@media queries**, **Angular CDK**, **ngIf** to configure a sidebar
+    - main-nav2.component.ts
+    - main-nav2.css
+    - main-nav2.html
 - Good example of setting links on the header nav and sidebar navs
